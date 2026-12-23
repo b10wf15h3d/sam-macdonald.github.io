@@ -56,15 +56,31 @@ a:hover{color:#86EFAC}
 .section-num{font-family:'JetBrains Mono',monospace;font-size:14px;color:#4ADE80}
 .section-title{margin:0;font-size:clamp(30px,3.5vw,44px);line-height:1.1;font-weight:700;color:#F2F7F4}
 .body-text{margin:0;font-size:18px;line-height:1.65;color:#C9D6CF}
+
+.site-header{border-bottom:1px solid #1C2B23;background:#0A0E0D;position:sticky;top:0;z-index:10}
+.site-header-inner{padding-top:18px;padding-bottom:18px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.site-logo{font-family:'JetBrains Mono',monospace;font-weight:800;font-size:20px;color:#F2F7F4;text-decoration:none;letter-spacing:-0.02em}
+.site-nav{display:flex;gap:24px;font-family:'JetBrains Mono',monospace;font-size:14px}
+#top{scroll-margin-top:120px}
+
+/* Phones: logo row scrolls away, a single 44px menu row stays pinned */
+@media (max-width:600px){
+  .site-header{top:-48px}
+  .site-header:has(.site-logo:focus-visible){top:0}
+  .site-header-inner{flex-direction:column;align-items:stretch;gap:0;padding-top:0;padding-bottom:0}
+  .site-logo{height:48px;line-height:52px;align-self:flex-start}
+  .site-nav{height:44px;align-items:center;justify-content:space-between;gap:0;font-size:13px}
+}
+@media (max-width:359px){.site-nav{font-size:12px}}
 </style>
 </head>
 <body>
 
 <!-- ── Header ── -->
-<header style="border-bottom:1px solid #1C2B23;background:#0A0E0D;position:sticky;top:0;z-index:10">
-<div class="wrap" style="padding-top:18px;padding-bottom:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
-  <a href="#top" style="font-family:'JetBrains Mono',monospace;font-weight:800;font-size:20px;color:#F2F7F4;text-decoration:none;letter-spacing:-0.02em">sam<span style="color:#4ADE80">_</span>macdonald</a>
-  <nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:8px 24px;font-family:'JetBrains Mono',monospace;font-size:14px">
+<header class="site-header">
+<div class="wrap site-header-inner">
+  <a href="#top" class="site-logo">sam<span style="color:#4ADE80">_</span>macdonald</a>
+  <nav aria-label="Main" class="site-nav">
     <a href="#about" style="color:#C9D6CF;text-decoration:none;padding:12px 0">./about</a>
     <a href="#projects" style="color:#C9D6CF;text-decoration:none;padding:12px 0">./projects</a>
     <a href="#talks" style="color:#C9D6CF;text-decoration:none;padding:12px 0">./talks</a>
