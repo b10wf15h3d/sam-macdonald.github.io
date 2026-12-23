@@ -42,16 +42,14 @@ a:hover{color:#86EFAC}
   font-size:13px;
   color:#8FA89B;
 }
-.talk-row{
-  border:1px solid #1C2B23;
-  border-radius:8px;
-  background:#0F1513;
-  padding:28px 32px;
-  display:flex;
-  flex-wrap:wrap;
-  align-items:center;
-  gap:16px 32px;
-}
+.talk-list{display:flex;flex-direction:column;gap:16px}
+.talk-card{border:1px solid #1C2B23;border-radius:8px;background:#0F1513;padding:28px 32px;display:grid;grid-template-columns:1fr 320px;gap:16px 32px;align-items:start}
+.talk-head{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.talk-head h3{margin:0;font-size:22px;line-height:1.25;font-weight:700;color:#F2F7F4}
+.talk-events{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.5;color:#C9D6CF}
+.talk-events li{display:flex;gap:18px;padding:4px 0}
+.talk-year{font-family:'JetBrains Mono',monospace;font-size:14px;line-height:24px;color:#8FA89B}
+@media (max-width:700px){.talk-card{grid-template-columns:1fr;padding:24px}}
 .wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
 .section-num{font-family:'JetBrains Mono',monospace;font-size:14px;color:#4ADE80}
 .section-title{margin:0;font-size:clamp(30px,3.5vw,44px);line-height:1.1;font-weight:700;color:#F2F7F4}
@@ -193,83 +191,57 @@ a:hover{color:#86EFAC}
     <p class="body-text">I talk about the human side of cyber security: what stress and burnout actually look like in this industry, and what we can do about it.</p>
   </div>
 
-  <div style="display:flex;flex-direction:column;gap:16px">
-    <div class="talk-row">
-      <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:6px">
-        <h3 style="margin:0;font-size:20px;font-weight:700;color:#F2F7F4">Self Pwning</h3>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#A9B9B1">BSides Barcelona · 2026</p>
+  <div class="talk-list">
+    <div class="talk-card">
+      <div class="talk-head">
+        <h3>Self Pwning</h3>
+        <span class="sm-tag">mental health</span>
       </div>
-      <div style="flex:0 0 auto"><span class="sm-tag">mental health</span></div>
+      <ul class="talk-events">
+        <li><span class="talk-year">2026</span>BSides Barcelona</li>
+        <li><span class="talk-year">2026</span>CRESTCon</li>
+        <li><span class="talk-year">2025</span>BSides London</li>
+        <li><span class="talk-year">2025</span>BSides Vienna</li>
+      </ul>
     </div>
-    <div class="talk-row">
-      <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:6px">
-        <h3 style="margin:0;font-size:20px;font-weight:700;color:#F2F7F4">Self Pwning</h3>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#A9B9B1">CRESTCon · 2026</p>
+    <div class="talk-card">
+      <div class="talk-head">
+        <h3>So You Want To Be A Hacker?</h3>
+        <span class="sm-tag">careers</span>
       </div>
-      <div style="flex:0 0 auto"><span class="sm-tag">mental health</span></div>
+      <ul class="talk-events">
+        <li><span class="talk-year">2025</span>BSides Newcastle</li>
+      </ul>
     </div>
-    <div class="talk-row">
-      <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:6px">
-        <h3 style="margin:0;font-size:20px;font-weight:700;color:#F2F7F4">Self Pwning</h3>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#A9B9B1">BSides London · 2025</p>
+    <div class="talk-card">
+      <div class="talk-head">
+        <h3>Dealing With Imposter Syndrome</h3>
+        <span class="sm-tag">mental health</span>
       </div>
-      <div style="flex:0 0 auto"><span class="sm-tag">mental health</span></div>
+      <ul class="talk-events">
+        <li><span class="talk-year">2025</span>BSides Kent</li>
+        <li><span class="talk-year">2024</span>BSides Ljubljana</li>
+        <li><span class="talk-year">2024</span>Elbsides</li>
+      </ul>
     </div>
-    <div class="talk-row">
-      <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:6px">
-        <h3 style="margin:0;font-size:20px;font-weight:700;color:#F2F7F4">Self Pwning</h3>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#A9B9B1">BSides Vienna · 2025</p>
+    <div class="talk-card">
+      <div class="talk-head">
+        <h3>I Know What You Did Last Summer</h3>
+        <span class="sm-tag">OSINT</span>
       </div>
-      <div style="flex:0 0 auto"><span class="sm-tag">mental health</span></div>
+      <ul class="talk-events">
+        <li><span class="talk-year">2024</span>BSides Cymru</li>
+        <li><span class="talk-year">2024</span>BSides Basingstoke</li>
+      </ul>
     </div>
-    <div class="talk-row">
-      <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:6px">
-        <h3 style="margin:0;font-size:20px;font-weight:700;color:#F2F7F4">So You Want To Be A Hacker?</h3>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#A9B9B1">BSides Newcastle · 2025</p>
+    <div class="talk-card">
+      <div class="talk-head">
+        <h3>OSINT Kill Chain</h3>
+        <span class="sm-tag">OSINT</span>
       </div>
-      <div style="flex:0 0 auto"><span class="sm-tag">careers</span></div>
-    </div>
-    <div class="talk-row">
-      <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:6px">
-        <h3 style="margin:0;font-size:20px;font-weight:700;color:#F2F7F4">Dealing With Imposter Syndrome</h3>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#A9B9B1">BSides Kent · 2025</p>
-      </div>
-      <div style="flex:0 0 auto"><span class="sm-tag">mental health</span></div>
-    </div>
-    <div class="talk-row">
-      <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:6px">
-        <h3 style="margin:0;font-size:20px;font-weight:700;color:#F2F7F4">Dealing With Imposter Syndrome</h3>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#A9B9B1">BSides Ljubljana · 2024</p>
-      </div>
-      <div style="flex:0 0 auto"><span class="sm-tag">mental health</span></div>
-    </div>
-    <div class="talk-row">
-      <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:6px">
-        <h3 style="margin:0;font-size:20px;font-weight:700;color:#F2F7F4">Dealing With Imposter Syndrome</h3>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#A9B9B1">Elbsides · 2024</p>
-      </div>
-      <div style="flex:0 0 auto"><span class="sm-tag">mental health</span></div>
-    </div>
-    <div class="talk-row">
-      <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:6px">
-        <h3 style="margin:0;font-size:20px;font-weight:700;color:#F2F7F4">I Know What You Did Last Summer</h3>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#A9B9B1">BSides Cymru · 2024</p>
-      </div>
-      <div style="flex:0 0 auto"><span class="sm-tag">OSINT</span></div>
-    </div>
-    <div class="talk-row">
-      <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:6px">
-        <h3 style="margin:0;font-size:20px;font-weight:700;color:#F2F7F4">I Know What You Did Last Summer</h3>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#A9B9B1">BSides Basingstoke · 2024</p>
-      </div>
-      <div style="flex:0 0 auto"><span class="sm-tag">OSINT</span></div>
-    </div>
-    <div class="talk-row">
-      <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:6px">
-        <h3 style="margin:0;font-size:20px;font-weight:700;color:#F2F7F4">OSINT Kill Chain</h3>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#A9B9B1">BSides Cambridge · 2023</p>
-      </div>
-      <div style="flex:0 0 auto"><span class="sm-tag">OSINT</span></div>
+      <ul class="talk-events">
+        <li><span class="talk-year">2023</span>BSides Cambridge</li>
+      </ul>
     </div>
   </div>
 
